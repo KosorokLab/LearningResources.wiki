@@ -27,9 +27,9 @@
 
 * Chakraborty, Bibhas, and Susan A. Murphy. "Dynamic treatment regimes." Annual review of statistics and its application 1 (2014): 447-464.
 
-%* Lavori, Philip W., and Ree Dawson. "Dynamic treatment regimes: practical design considerations." Clinical trials 1.1 (2004): 9-20.
+* Lavori, Philip W., and Ree Dawson. "Dynamic treatment regimes: practical design considerations." Clinical trials 1.1 (2004): 9-20.
 
-%* Zhao, Ying-Qi, and Eric B. Laber. "Estimation of optimal dynamic treatment regimes." Clinical Trials 11.4 (2014): 400-407.
+* Zhao, Ying-Qi, and Eric B. Laber. "Estimation of optimal dynamic treatment regimes." Clinical Trials 11.4 (2014): 400-407.
 
 
 
